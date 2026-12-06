@@ -13,7 +13,7 @@ COPY . .
 # -ldflags "-s -w" reduces the binary size by stripping debug information
 RUN CGO_ENABLED=0 go build -o horaires-piscine -ldflags "-s -w" ./cmd/horaires-piscine
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 WORKDIR /
 
